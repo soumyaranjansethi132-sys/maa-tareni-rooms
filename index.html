@@ -1,0 +1,170 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maa Tareni Rooms — Comfortable & Trusted Rooms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="brand">Maa Tareni Rooms</div>
+      <nav class="nav" id="mainNav">
+        <a href="#hero">Home</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#availability">Availability</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button class="btn ghost" id="callBtn">Call</button>
+        <button class="btn primary" id="bookNowTop">Book Now</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-label">Luxury stays made simple</span>
+        <h1 class="title">Maa Tareni Rooms</h1>
+        <p class="tagline">Experience room rental , polished service and effortless booking.</p>
+        <div class="hero-ctas">
+          <button class="btn primary" id="bookNow">Book Now</button>
+          <button class="btn outline" id="checkAvailability">Check Availability</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about glass">
+      <div class="section-head">
+        <span class="section-label">About Us</span>
+        <h2>Your trusted room rental destination</h2>
+      </div>
+      <p>Maa Tareni Rooms is designed for guests who value quality, comfort and luxury. Each space is styled for a smooth stay, with modern amenities, thoughtful service, and a calm environment for travelers, professionals, and families.</p>
+    </section>
+
+    <section id="rooms" class="container rooms">
+      <div class="section-head">
+        <span class="section-label">Our Rooms</span>
+        <h2>Eight premium rooms with modern convenience</h2>
+      </div>
+      <div class="rooms-grid" id="roomsGrid"></div>
+    </section>
+
+    <section id="availability" class="container availability glass">
+      <div class="section-head">
+        <span class="section-label">Owner Controls</span>
+        <h2>Edit room status and content instantly</h2>
+        <p class="section-copy">This owner panel uses simple data in script.js. Update room names, availability, images, reviews, and contact details from one place.</p>
+      </div>
+      <div class="availability-list" id="availabilityList"></div>
+    </section>
+
+    <section id="booking" class="container booking glass">
+      <div class="booking-panel">
+        <div class="booking-header">
+          <span class="section-label">Booking Enquiry</span>
+          <h2>Reserve your premium room</h2>
+          <p class="section-copy">Tell us your details and we will confirm availability immediately.</p>
+        </div>
+        <form id="bookingForm" class="form booking-form">
+          <div class="form-grid">
+            <label>
+              Full Name
+              <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+            </label>
+            <label>
+              Mobile Number
+              <input type="tel" id="mobile" name="mobile" placeholder="7008702427" pattern="[0-9+\- ]{7,}" required>
+            </label>
+            <label>
+              Select Room
+              <select id="selectRoom" name="room" required></select>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send Booking Request</button>
+          </div>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="reviews" class="container reviews glass">
+      <div class="section-head">
+        <span class="section-label">Guest Reviews</span>
+        <h2>Real reviews from real guests</h2>
+      </div>
+      <div class="reviews-frame">
+        <div class="reviews-grid" id="reviewsGrid"></div>
+        <div class="review-form-panel glass-soft">
+          <h3>Submit your review</h3>
+          <form id="reviewForm" class="review-form">
+            <label>
+              Name
+              <input type="text" id="reviewName" placeholder="Your name" required>
+            </label>
+            <label>
+              Rating
+              <select id="reviewRating" required>
+                <option value="">Choose rating</option>
+                <option value="5">★★★★★ 5</option>
+                <option value="4">★★★★☆ 4</option>
+                <option value="3">★★★☆☆ 3</option>
+                <option value="2">★★☆☆☆ 2</option>
+                <option value="1">★☆☆☆☆ 1</option>
+              </select>
+            </label>
+            <label>
+              Message
+              <textarea id="reviewMessage" rows="4" placeholder="Tell us about your stay" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Submit Review</button>
+            <div class="form-message" id="reviewMessageBox" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact glass">
+      <div class="section-head">
+        <span class="section-label">Contact</span>
+        <h2>Reach out to Maa Tareni Rooms</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Call Us</h3>
+          <a href="tel:+917008702427">7008702427</a>
+        </div>
+        <div class="contact-card">
+          <h3>Email</h3>
+          <a href="mailto:soumyaranjansethi132@gmail.com">soumyaranjansethi132@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <h3>Stay Assurance</h3>
+          <p>Premium rooms, luxury finishes, and thoughtful service for every stay.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <div class="loading-overlay" id="loadingOverlay">Loading Maa Tareni Rooms...</div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Maa Tareni Rooms</div>
+      <div class="social muted">Phone: 7008702427 • Email: soumyaranjansethi132@gmail.com</div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
